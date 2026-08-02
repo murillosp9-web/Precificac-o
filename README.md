@@ -1,1 +1,1 @@
-# Precificac-o
+Projeto base para Vercel. Execute npm install e depois deploy.
